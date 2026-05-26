@@ -1,0 +1,4 @@
+Input_Parameters,Values,Instructions
+Directory,outputs/figure_5/raw_simulations,Directory where simulation folders are found
+Total_Timesteps,5000,The total number of timesteps in each simulation folder
+Total_Number_Monomers,1000,The total number of Native and AggregateProne monomers

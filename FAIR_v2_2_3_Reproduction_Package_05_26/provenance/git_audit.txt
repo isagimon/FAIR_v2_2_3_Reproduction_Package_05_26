@@ -1,0 +1,21 @@
+Repository version audit
+========================
+
+Date generated:
+Thu May  7 13:56:52 EDT 2026
+
+Repository path:
+published_repo_clone/FAIR_Implementation_ABM
+
+Git tag:
+v2.2.3
+
+Commit hash:
+a7801f6d13fe9354a46e7958dc5c12da3c77f3dd
+
+Git status:
+HEAD detached at v2.2.3
+nothing to commit, working tree clean
+
+Last commit:
+a7801f6 Updated Figure 5

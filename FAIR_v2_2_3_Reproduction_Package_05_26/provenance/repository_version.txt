@@ -1,0 +1,27 @@
+Repository used for reproduction runs
+====================================
+
+Repository:
+FAIR_Implementation_ABM
+
+GitHub source:
+git@github.com:isagimon/FAIR_Implementation_ABM.git
+
+Published version/tag:
+v2.2.3
+
+Pinned commit hash:
+a7801f6d13fe9354a46e7958dc5c12da3c77f3dd
+
+Clone location:
+published_repo_clone/FAIR_Implementation_ABM
+
+Git status at setup:
+HEAD detached at v2.2.3
+nothing to commit, working tree clean
+
+Source-code modification policy:
+No files inside published_repo_clone/FAIR_Implementation_ABM will be edited. This clone is preserved as an untouched copy of the published v2.2.3 repository.
+
+Execution strategy:
+All CRC-specific launch logic will be placed outside the published repository in the wrapper/ directory.
